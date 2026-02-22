@@ -1,3 +1,10 @@
 altair
 pandas
 streamlit
+torch
+torchaudio
+soundfile
+
+numpy
+matplotlib
+pandas
